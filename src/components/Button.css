@@ -1,0 +1,28 @@
+.buttons {
+    margin-top: 70px;
+    display: flex;
+    gap: 15px;
+}
+
+button {
+    border: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    color: #fff;
+    font-size: 20px;
+    cursor: pointer;
+}
+
+.start {
+    background-color: green;
+}
+
+.pause {
+    background-color: blueviolet;
+    
+}
+
+.reset {
+    background-color: salmon;
+    
+}
