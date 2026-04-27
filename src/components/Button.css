@@ -1,28 +1,42 @@
 .buttons {
-    margin-top: 70px;
-    display: flex;
-    gap: 15px;
+  margin-top: 70px;
+  display: flex;
+  justify-content: center;
+  gap: 14px;
 }
 
 button {
-    border: none;
-    padding: 10px 20px;
-    border-radius: 30px;
-    color: #fff;
-    font-size: 20px;
-    cursor: pointer;
+  min-width: 110px;
+  padding: 13px 22px;
+  border: none;
+  border-radius: 999px;
+  color: #fff;
+  font-size: 17px;
+  font-weight: 700;
+  cursor: pointer;
+  box-shadow: 0 10px 24px rgba(0, 0, 0, 0.18);
+  transition: transform 0.2s ease;
+}
+
+button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 14px 28px rgba(0, 0, 0, 0.24);
+  filter: brightness(1.08);
+}
+
+button:active {
+  transform: translateY(0);
+  box-shadow: 0 6px 14px rgba(0, 0, 0, 0.18);
 }
 
 .start {
-    background-color: green;
+  background: linear-gradient(135deg, #22c55e, #16a34a);
 }
 
 .pause {
-    background-color: blueviolet;
-    
+  background: linear-gradient(135deg, #8b5cf6, #6d28d9);
 }
 
 .reset {
-    background-color: salmon;
-    
+  background: linear-gradient(135deg, #fb7185, #e11d48);
 }
