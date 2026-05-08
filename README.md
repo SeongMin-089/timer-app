@@ -1,16 +1,17 @@
-# React + Vite
+# 타이머 앱
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+React를 활용해 만든 간단한 타이머 앱입니다.  
+시작, 일시 정지, 초기화 버튼을 통해 시간을 측정할 수 있습니다.
 
-Currently, two official plugins are available:
+## 배포 링크
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+https://timer-app-fawn.vercel.app/
 
-## React Compiler
+## 주요 기능
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
-
-## Expanding the ESLint configuration
-
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- 타이머 시작 기능
+- 타이머 일시 정지 기능
+- 타이머 초기화 기능
+- `분:초` 형식으로 시간 표시
+- 버튼 컴포넌트 분리
+- `useState`, `useRef`를 활용한 타이머 상태 관리
